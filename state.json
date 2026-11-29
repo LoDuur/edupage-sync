@@ -1,56 +1,5 @@
 {
  "events": {
-  "2026-09-30|1|*142": {
-   "date": "2026-09-30",
-   "dayType": "midweek",
-   "description": "Skolotājs: L.Māziņa\nStundas: 1.–2.\nStundu saraksts v513",
-   "end": "2026-09-30T09:50:00+03:00",
-   "gcal_id": "bl4v76oafuob53dogpgqca8pqo",
-   "groups": [],
-   "hash": "9e0d620a27dd5ee9c8d355765f9b081671e72a73",
-   "location": "303.",
-   "periods": "1.–2.",
-   "start": "2026-09-30T08:10:00+03:00",
-   "summary": "Sports",
-   "teachers": [
-    "L.Māziņa"
-   ],
-   "version": "513"
-  },
-  "2026-09-30|6|*583": {
-   "date": "2026-09-30",
-   "dayType": "midweek",
-   "description": "Skolotājs: A.Eiklone\nStundas: 6.–7.\nStundu saraksts v513",
-   "end": "2026-09-30T14:00:00+03:00",
-   "gcal_id": "c49du6aier47qqsqkhrmuudkbc",
-   "groups": [],
-   "hash": "71a9d329871cb82d012739e9c8a5393a91098108",
-   "location": "354.",
-   "periods": "6.–7.",
-   "start": "2026-09-30T12:30:00+03:00",
-   "summary": "Latviešu val. I",
-   "teachers": [
-    "A.Eiklone"
-   ],
-   "version": "513"
-  },
-  "2026-09-30|8|*302": {
-   "date": "2026-09-30",
-   "dayType": "midweek",
-   "description": "Skolotājs: E.Millere\nStundas: 8.–9.\nStundu saraksts v513",
-   "end": "2026-09-30T15:40:00+03:00",
-   "gcal_id": "8cnafhm0adhdho9a19cairnbek",
-   "groups": [],
-   "hash": "6b652259b8648113cd7bb8ac81c307624b19e5ed",
-   "location": "356.",
-   "periods": "8.–9.",
-   "start": "2026-09-30T14:10:00+03:00",
-   "summary": "Matemātika I",
-   "teachers": [
-    "E.Millere"
-   ],
-   "version": "513"
-  },
   "2026-10-01|2|*1014": {
    "date": "2026-10-01",
    "dayType": "midweek",
