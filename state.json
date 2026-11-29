@@ -6199,8 +6199,8 @@
    "version": "525"
   }
  },
- "last_daily": "2026-11-24",
- "last_daily_at": "2026-11-24T22:53:55+02:00",
+ "last_daily": "2026-11-29",
+ "last_daily_at": "2026-11-29T21:07:25+02:00",
  "seen_versions": [
   "505",
   "507",
@@ -6217,5 +6217,18 @@
   "524",
   "525"
  ],
- "substitutions": {}
+ "substitutions": {
+  "2026-12-02|1 - 2|Programmas izstrādes process - (Uškāns Kaspars), (V115.), stunda nenotiek": {
+   "date": "2026-12-02",
+   "kind": "change",
+   "period": "1 - 2",
+   "text": "Programmas izstrādes process - (Uškāns Kaspars), (V115.), stunda nenotiek"
+  },
+  "2026-12-02|3|Svešval.(B1)- krievu val. - (Sorochynska Olha), (310.), stunda nenotiek": {
+   "date": "2026-12-02",
+   "kind": "change",
+   "period": "3",
+   "text": "Svešval.(B1)- krievu val. - (Sorochynska Olha), (310.), stunda nenotiek"
+  }
+ }
 }
