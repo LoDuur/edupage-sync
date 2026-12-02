@@ -1,124 +1,5 @@
 {
  "events": {
-  "2026-10-02|1|*969": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: I.Posse\nStundas: 1.–2.\nStundu saraksts v513",
-   "end": "2026-10-02T09:40:00+03:00",
-   "gcal_id": "0v8cg5ljnkjbf618v1d4vc3rq4",
-   "groups": [],
-   "hash": "75a727275c20f7fe2e441ad4c2470846b65d6456",
-   "location": "221.",
-   "periods": "1.–2.",
-   "start": "2026-10-02T08:10:00+03:00",
-   "summary": "Dabaszinības",
-   "teachers": [
-    "I.Posse"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|3|*587": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: A.Šamšele\nStundas: 3.\nStundu saraksts v513",
-   "end": "2026-10-02T10:25:00+03:00",
-   "gcal_id": "kg15bpvdgvogc48cf62r5uk1a4",
-   "groups": [],
-   "hash": "b91cad590fbfc7cf35720c6ede816e6ad3540e8c",
-   "location": "355.",
-   "periods": "3.",
-   "start": "2026-10-02T09:45:00+03:00",
-   "summary": "Sociālās zin. un vēsture",
-   "teachers": [
-    "A.Šamšele"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|4|*587": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: A.Šamšele\nStundas: 4.\nStundu saraksts v513",
-   "end": "2026-10-02T11:10:00+03:00",
-   "gcal_id": "hrieth542v9cja1pm4fk7jg6f8",
-   "groups": [],
-   "hash": "03410ebb089015b1a76c64c1d04c59867b1f1b5b",
-   "location": "355.",
-   "periods": "4.",
-   "start": "2026-10-02T10:30:00+03:00",
-   "summary": "Sociālās zin. un vēsture",
-   "teachers": [
-    "A.Šamšele"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|5|*593": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: I.Kobiaka\nStundas: 5.–6.\nStundu saraksts v513",
-   "end": "2026-10-02T12:40:00+03:00",
-   "gcal_id": "g9rku4cve9bj62lsllm5olsd3s",
-   "groups": [],
-   "hash": "d68f0e9c987c6e46d6780db1872203de2bfb5fa1",
-   "location": "353.",
-   "periods": "5.–6.",
-   "start": "2026-10-02T11:15:00+03:00",
-   "summary": "Iniciatīva un uzņēmējdarb. (1.l.)",
-   "teachers": [
-    "I.Kobiaka"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|7|*1180": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: O.Sorochynska\nStundas: 7.\nStundu saraksts v513",
-   "end": "2026-10-02T13:25:00+03:00",
-   "gcal_id": "12681bttj928ebpkmvbascj18o",
-   "groups": [],
-   "hash": "6d5a494be9c4a4f6caa9ecc8e6069442570756a8",
-   "location": "310.",
-   "periods": "7.",
-   "start": "2026-10-02T12:45:00+03:00",
-   "summary": "Svešval.(B1)- krievu val.",
-   "teachers": [
-    "O.Sorochynska"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|8|*584": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: A.Eiklone\nStundas: 8.\nStundu saraksts v513",
-   "end": "2026-10-02T14:10:00+03:00",
-   "gcal_id": "t7sevfaphq4psl4mvfdat6ue3o",
-   "groups": [],
-   "hash": "e3af5d8c7e1e4f87330873139d394e14b18d61f3",
-   "location": "354.",
-   "periods": "8.",
-   "start": "2026-10-02T13:30:00+03:00",
-   "summary": "Latviešu val. I",
-   "teachers": [
-    "A.Eiklone"
-   ],
-   "version": "513"
-  },
-  "2026-10-02|9|*584": {
-   "date": "2026-10-02",
-   "dayType": "friday",
-   "description": "Skolotājs: A.Eiklone\nStundas: 9.\nStundu saraksts v513",
-   "end": "2026-10-02T14:55:00+03:00",
-   "gcal_id": "rnitb9fajkneb31pja28css4i8",
-   "groups": [],
-   "hash": "056936270d16307efa9b654bb3764c7f7d6ba84e",
-   "location": "354.",
-   "periods": "9.",
-   "start": "2026-10-02T14:15:00+03:00",
-   "summary": "Latviešu val. I",
-   "teachers": [
-    "A.Eiklone"
-   ],
-   "version": "513"
-  },
   "2026-10-05|1|*969": {
    "date": "2026-10-05",
    "dayType": "monday",
@@ -6117,6 +5998,12 @@
    "kind": "change",
    "period": "3",
    "text": "Svešval.(B1)- krievu val. - (Sorochynska Olha), (310.), stunda nenotiek"
+  },
+  "2026-12-03|8 - 9|(Svešval.(B1)- krievu val.) ➔ Programmas izstrādes process - Aizvietošana: (Sorochynska Olha) ➔ Uškāns Kaspars, Mainīt kabinetu: (310.) ➔ V115., Priekšmeta maiņa": {
+   "date": "2026-12-03",
+   "kind": "change",
+   "period": "8 - 9",
+   "text": "(Svešval.(B1)- krievu val.) ➔ Programmas izstrādes process - Aizvietošana: (Sorochynska Olha) ➔ Uškāns Kaspars, Mainīt kabinetu: (310.) ➔ V115., Priekšmeta maiņa"
   }
  }
 }
