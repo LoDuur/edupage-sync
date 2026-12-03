@@ -5987,18 +5987,6 @@
   "525"
  ],
  "substitutions": {
-  "2026-12-02|1 - 2|Programmas izstrādes process - (Uškāns Kaspars), (V115.), stunda nenotiek": {
-   "date": "2026-12-02",
-   "kind": "change",
-   "period": "1 - 2",
-   "text": "Programmas izstrādes process - (Uškāns Kaspars), (V115.), stunda nenotiek"
-  },
-  "2026-12-02|3|Svešval.(B1)- krievu val. - (Sorochynska Olha), (310.), stunda nenotiek": {
-   "date": "2026-12-02",
-   "kind": "change",
-   "period": "3",
-   "text": "Svešval.(B1)- krievu val. - (Sorochynska Olha), (310.), stunda nenotiek"
-  },
   "2026-12-03|8 - 9|(Svešval.(B1)- krievu val.) ➔ Programmas izstrādes process - Aizvietošana: (Sorochynska Olha) ➔ Uškāns Kaspars, Mainīt kabinetu: (310.) ➔ V115., Priekšmeta maiņa": {
    "date": "2026-12-03",
    "kind": "change",
