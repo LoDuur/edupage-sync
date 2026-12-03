@@ -1,16 +1,17 @@
 import { esc, subjectColor, addDays, weekStartOf, todayIso, shortDate, hhmm, weekRange, stateHtml, DAY_SHORT, DAY_MIN, savePref, getPrefs, parseIso } from "./store.js";
+import { applySubstitutions } from "./substitutions.js";
 
 const MIN_PERIODS = 10;
 const FREE_WINDOW_MINUTES = 45;
 const MAX_SPLIT_PERIODS = 4;
 const WEEKDAY_BELLS = ["monday", "midweek", "midweek", "midweek", "friday"];
 const mobile = matchMedia("(max-width: 767px)");
+const SUB_FLAGS = { change: "mainīta", cancel: "atcelta", add: "pievienota" };
 
 export const periodRange = periods => {
   const numbers = (String(periods).match(/\d+/g) || ["1"]).map(Number);
   return [numbers[0], numbers[numbers.length - 1]];
 };
-const subPeriods = sub => (String(sub.period).match(/\d+/g) || []).map(Number);
 export const isBreak = event => /^pusdienas/i.test(event.summary);
 export const minutesOf = iso => Number(iso.slice(11, 13)) * 60 + Number(iso.slice(14, 16));
 const clockOf = minutes => `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
@@ -37,36 +38,38 @@ function lessonState(event, now) {
   return { cls: "", progress: 0 };
 }
 
-function lessonHtml(event, subs, now, extraStyle = "") {
+const subFlag = event => event.subKind ? `<span class="flag is-${event.subKind}">${SUB_FLAGS[event.subKind]}</span>` : "";
+const subClass = event => event.subKind && `is-sub-${event.subKind}`;
+const wasText = event => event.original ? `Bija: ${[event.original.summary, event.original.location, event.original.teachers.join(", ")].filter(Boolean).join(" · ")}` : "";
+const lunchAttrs = event => isBreak(event) ? ` data-menu="${event.date}" role="button" tabindex="0" aria-haspopup="dialog" aria-label="${esc(`${event.summary} ${hhmm(event.start)}–${hhmm(event.end)} — atvērt dienas piedāvājumu`)}"` : "";
+
+function lessonHtml(event, now, extraStyle = "") {
   const [first, last] = periodRange(event.periods);
-  const touched = subs.some(sub => sub.date === event.date && subPeriods(sub).some(p => p >= first && p <= last));
   const state = lessonState(event, now);
-  const classes = ["lesson", isBreak(event) && "is-break", first !== last && "is-block", state.cls].filter(Boolean).join(" ");
+  const classes = ["lesson", isBreak(event) && "is-break", first !== last && "is-block", subClass(event), state.cls].filter(Boolean).join(" ");
   const teacher = event.teachers?.join(", ") || "";
-  const title = [event.summary, `${hhmm(event.start)}–${hhmm(event.end)}`, `${event.periods} st.`, event.location, teacher, event.groups?.join(", ")].filter(Boolean).join(" · ");
-  return `<div class="${classes}" style="--c:${subjectColor(event.summary)};--progress:${state.progress}%;${extraStyle}" title="${esc(title)}">
-    ${touched ? '<span class="flag">izmaiņa</span>' : ""}
+  const title = [event.summary, `${hhmm(event.start)}–${hhmm(event.end)}`, `${event.periods} st.`, event.location, teacher, event.groups?.join(", "), event.subKind && SUB_FLAGS[event.subKind], wasText(event)].filter(Boolean).join(" · ");
+  return `<div class="${classes}" style="--c:${subjectColor(event.summary)};--progress:${state.progress}%;${extraStyle}" title="${esc(title)}"${lunchAttrs(event)}>
+    ${subFlag(event)}
     <div class="lesson-top">${hhmm(event.start)}–${hhmm(event.end)}</div>
     <div class="lesson-title">${esc(event.summary)}</div>
     <div class="lesson-meta"><span class="who">${esc(teacher)}</span><span class="room">${esc(event.location)}</span></div>
   </div>`;
 }
 
-function dayLessonHtml(event, subs, now) {
-  const [first, last] = periodRange(event.periods);
-  const touched = subs.some(sub => subPeriods(sub).some(p => p >= first && p <= last));
+function dayLessonHtml(event, now) {
   const state = lessonState(event, now);
-  const classes = ["day-lesson", isBreak(event) && "is-break", state.cls].filter(Boolean).join(" ");
+  const classes = ["day-lesson", isBreak(event) && "is-break", subClass(event), state.cls].filter(Boolean).join(" ");
   const meta = [event.location, event.teachers?.join(", "), event.groups?.join(", ")].filter(Boolean).map(esc).join(" · ");
   const left = state.cls === "is-now" ? `<span class="dl-left">vēl ${Math.max(1, Math.ceil((Date.parse(event.end) - now) / 60000))} min</span>` : "";
-  return `<div class="${classes}" style="--c:${subjectColor(event.summary)};--progress:${state.progress}%">
-    <div class="dl-top"><span class="dl-time"><b>${hhmm(event.start)}</b> — ${hhmm(event.end)}</span><span class="dl-period">${left}${touched ? '<span class="flag">izmaiņa</span>' : ""}${esc(event.periods)}</span></div>
+  return `<div class="${classes}" style="--c:${subjectColor(event.summary)};--progress:${state.progress}%"${event.original ? ` title="${esc(wasText(event))}"` : ""}${lunchAttrs(event)}>
+    <div class="dl-top"><span class="dl-time"><b>${hhmm(event.start)}</b> — ${hhmm(event.end)}</span><span class="dl-period">${left}${subFlag(event)}${esc(event.periods)}</span></div>
     <div class="dl-title"><i aria-hidden="true"></i>${esc(event.summary)}</div>
     ${meta ? `<div class="dl-meta">${meta}</div>` : ""}
   </div>`;
 }
 
-export function createTimetable(elements, { onWeekChange } = {}) {
+export function createTimetable(elements, { onWeekChange, onLunch } = {}) {
   const prefs = getPrefs().v2;
   let index = null;
   let classData = null;
@@ -75,9 +78,8 @@ export function createTimetable(elements, { onWeekChange } = {}) {
   let layout = prefs.layout === "day" ? "day" : "week";
 
   const weeks = () => (classData?.weeks || []).map(w => w.weekStart).sort();
-  const lessons = () => (classData?.events || []).flatMap(splitByPeriod);
+  const lessons = () => applySubstitutions((classData?.events || []).flatMap(splitByPeriod), classData?.substitutions || [], index?.bells || {});
   const eventsOn = iso => lessons().filter(e => e.date === iso).sort((a, b) => periodRange(a.periods)[0] - periodRange(b.periods)[0] || a.start.localeCompare(b.start));
-  const subsOn = iso => (classData?.substitutions || []).filter(s => s.date === iso);
 
   function defaultWeek() {
     const today = todayIso();
@@ -130,8 +132,7 @@ export function createTimetable(elements, { onWeekChange } = {}) {
     const days = Array.from({ length: 5 }, (_, i) => {
       const iso = addDays(weekStart, i);
       const events = eventsOn(iso);
-      const subs = subsOn(iso);
-      const cells = events.map(e => { const [a, b] = periodRange(e.periods); return lessonHtml(e, subs, now, `grid-column:${a}/${b + 1}`); }).join("");
+      const cells = events.map(e => { const [a, b] = periodRange(e.periods); return lessonHtml(e, now, `grid-column:${a}/${b + 1}`); }).join("");
       return `<div class="grid-day${iso === todayIso() ? " is-today" : ""}"><b>${DAY_SHORT[i]}</b><small>${shortDate(iso)}</small></div>
         <div class="grid-row${events.length ? "" : " is-empty"}">${cells || '<span class="grid-empty">Nav stundu</span>'}${nowLineHtml(iso, periods, now)}</div>`;
     }).join("");
@@ -144,7 +145,6 @@ export function createTimetable(elements, { onWeekChange } = {}) {
       return `<button type="button" data-day="${iso}" aria-pressed="${iso === selectedDay}" class="${iso === todayIso() ? "is-today" : ""}"><span>${DAY_MIN[i]}</span><b>${shortDate(iso).slice(0, 2)}</b></button>`;
     }).join("");
     const events = eventsOn(selectedDay);
-    const subs = subsOn(selectedDay);
     const isToday = selectedDay === todayIso();
     const m = nowMinutes(now);
     let nowPlaced = !isToday || !events.length || m < minutesOf(events[0].start) || m >= Math.max(...events.map(e => minutesOf(e.end)));
@@ -156,14 +156,14 @@ export function createTimetable(elements, { onWeekChange } = {}) {
       let marker = "";
       if (!nowPlaced && m < minutesOf(event.start)) { marker = `<div class="day-now" aria-label="Pašreizējais laiks"><span>${clockOf(m)}</span></div>`; nowPlaced = true; }
       if (!nowPlaced && m < minutesOf(event.end)) nowPlaced = true;
-      return gapRow + marker + dayLessonHtml(event, subs, now);
+      return gapRow + marker + dayLessonHtml(event, now);
     }).join("");
     return `<div class="day-strip" role="group" aria-label="Diena">${strip}</div>${items ? `<div class="day-list">${items}</div>` : stateHtml("Nav stundu", "Šajā dienā stundu saraksts ir tukšs.")}`;
   }
 
   function renderNow(now) {
     const today = todayIso();
-    const upcoming = lessons().filter(e => Date.parse(e.end) > now && !isBreak(e)).sort((a, b) => a.start.localeCompare(b.start));
+    const upcoming = lessons().filter(e => Date.parse(e.end) > now && !isBreak(e) && e.subKind !== "cancel").sort((a, b) => a.start.localeCompare(b.start));
     const current = upcoming.find(e => Date.parse(e.start) <= now);
     const next = upcoming.find(e => Date.parse(e.start) > now);
     const parts = [];
@@ -222,10 +222,18 @@ export function createTimetable(elements, { onWeekChange } = {}) {
     button.addEventListener("click", () => { layout = button.dataset.layout; savePref("layout", layout); render(); });
   }
   elements.root.addEventListener("click", event => {
+    const lunch = event.target.closest("[data-menu]");
+    if (lunch) { onLunch?.(lunch.dataset.menu); return; }
     const day = event.target.closest("[data-day]");
     if (!day) return;
     selectedDay = day.dataset.day;
     render();
+  });
+  elements.root.addEventListener("keydown", event => {
+    const lunch = event.target.closest("[data-menu]");
+    if (!lunch || (event.key !== "Enter" && event.key !== " ")) return;
+    event.preventDefault();
+    onLunch?.(lunch.dataset.menu);
   });
   mobile.addEventListener("change", render);
 

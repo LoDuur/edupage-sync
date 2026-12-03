@@ -1,5 +1,6 @@
 import { fetchJSON, getPrefs, savePref, esc, fold, stateHtml, formatStamp, isOffline, applyTheme } from "./store.js";
 import { createTimetable } from "./timetable.js";
+import { createMenu } from "./menu.js";
 import { renderChanges, unseenCount } from "./changes.js";
 import { createConsult } from "./consult.js";
 import { createBus } from "./bus.js";
@@ -8,17 +9,19 @@ import { createTerminal } from "./terminal.js";
 import { openArena } from "./commands.js";
 import { setupPwa } from "./pwa.js";
 
-const POLL_MS = 2 * 60 * 1000;
+const POLL_MS = 60 * 1000;
 const TABS = { saraksts: "Stundu saraksts", izmainas: "Izmaiņas", konsultacijas: "Konsultācijas", autobusi: "Pilsētas autobusi", starppilsetu: "Starppilsētu" };
 const $ = id => document.getElementById(id);
+const fresh = path => `${path}?t=${Date.now()}`;
 
 const state = { index: null, classId: getPrefs().v2.classId || null, classData: null, entries: [], fromCache: false, tab: null };
 
+const menu = createMenu({ sheet: $("menu-sheet"), title: $("menu-sheet-title"), body: $("menu-body") });
 const timetable = createTimetable({
   root: $("timetable"), nowStrip: $("now-strip"), weekLabel: $("week-label"),
   prev: $("week-prev"), next: $("week-next"), today: $("week-today"),
   layoutButtons: document.querySelectorAll("[data-layout]"),
-});
+}, { onLunch: iso => menu.open(iso) });
 const consult = createConsult($("consult"), $("consult-lead"));
 const bus = createBus($("bus"));
 const intercity = createIntercity($("intercity"));
@@ -119,8 +122,8 @@ async function loadClass({ silent = false } = {}) {
   if (!silent) timetable.showLoading();
   try {
     const [classResult, changesResult] = await Promise.all([
-      fetchJSON(`../classes/${encodeURIComponent(info.id)}.json`),
-      fetchJSON(`../classes/${encodeURIComponent(info.id)}.changes.json`).catch(error => ({ body: { entries: error.status === 404 ? [] : state.entries }, fromCache: error.status !== 404 })),
+      fetchJSON(fresh(`../classes/${encodeURIComponent(info.id)}.json`)),
+      fetchJSON(fresh(`../classes/${encodeURIComponent(info.id)}.changes.json`)).catch(error => ({ body: { entries: error.status === 404 ? [] : state.entries }, fromCache: error.status !== 404 })),
     ]);
     if (state.classId !== info.id) return;
     const isUpdate = silent && state.classData && state.classData.updated !== classResult.body.updated;
@@ -154,7 +157,7 @@ function selectClass(id) {
 
 async function loadIndex({ silent = false } = {}) {
   try {
-    const { body } = await fetchJSON("../classes/index.json");
+    const { body } = await fetchJSON(fresh("../classes/index.json"));
     if (!Array.isArray(body?.classes)) throw new Error("invalid_index");
     state.index = body;
     timetable.setIndex(body);

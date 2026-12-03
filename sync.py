@@ -70,18 +70,26 @@ def api(path, args):
     return r.json()["r"]
 
 
+def version_week(tt):
+    valid_from = date.fromisoformat(tt["datefrom"])
+    m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})", tt.get("text", ""))
+    if m:
+        labelled = date(int(m[3]), int(m[2]), int(m[1]))
+        week_start = labelled - timedelta(days=labelled.weekday())
+        if week_start + timedelta(days=4) >= valid_from:
+            return week_start
+    if valid_from.weekday() >= 5:
+        return valid_from + timedelta(days=7 - valid_from.weekday())
+    return valid_from - timedelta(days=valid_from.weekday())
+
+
 def fetch_versions(today):
     data = api("timetable/server/ttviewer.js?__func=getTTViewerData", [None, today.year])
     by_week = {}
     for tt in data["regular"]["timetables"]:
         if tt.get("hidden"):
             continue
-        m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})", tt.get("text", ""))
-        if m:
-            d = date(int(m[3]), int(m[2]), int(m[1]))
-        else:
-            d = date.fromisoformat(tt["datefrom"])
-        week_start = d - timedelta(days=d.weekday())
+        week_start = version_week(tt)
         if not (today - timedelta(days=PAST_DAYS) <= week_start <= today + timedelta(days=FUTURE_DAYS)):
             continue
         cur = by_week.get(week_start)

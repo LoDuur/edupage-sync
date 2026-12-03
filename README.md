@@ -31,20 +31,16 @@ Alternative for any calendar app: subscribe to
 
 ## Fast trigger
 
-GitHub's `schedule:` is best effort and often fires 10–30 minutes late, so the crons in `.github/workflows/sync.yml` are only a fallback. An external scheduler (cron-job.org) calls the workflow directly:
+GitHub's `schedule:` is best effort and in practice fires only every few hours, so the crons in `.github/workflows/sync.yml` are only a fallback. The `edupage-proxy` Worker has a Cron Trigger (`proxy/wrangler.toml`, every 5 minutes 04:00–21:55 UTC ≈ 06:00–00:00 Europe/Riga) whose `scheduled` handler calls:
 
 ```
-POST https://api.github.com/repos/<user>/edupage-sync/actions/workflows/sync.yml/dispatches
-Authorization: Bearer <token>
-Accept: application/vnd.github+json
-X-GitHub-Api-Version: 2022-11-28
-
+POST https://api.github.com/repos/LoDuur/edupage-sync/actions/workflows/sync.yml/dispatches
 {"ref":"main"}
 ```
 
-Token: a fine-grained personal access token limited to this repository with **Actions: read and write**. Store it in the scheduler only; it is never needed in the repo. A successful call returns `204 No Content`.
+One-time setup: create a fine-grained personal access token limited to this repository with **Actions: read and write**, then `cd proxy && npx wrangler secret put GITHUB_DISPATCH_TOKEN` and `npx wrangler deploy`. Without the secret the handler does nothing. A failed call shows up as a failed cron invocation in the Worker's logs. Runs are serialised by the `sync` concurrency group.
 
-Schedule: every 2 minutes, 06:00–23:00 Europe/Riga, every day. Do not poll more often than every 1–2 minutes — runs are serialised by the `sync` concurrency group and each one hits EduPage through the proxy.
+The v2 page re-fetches its data with a cache-busting query every minute while visible (and on focus/online), and shows "Stundu saraksts atjaunināts" when it changes.
 
 ## WhatsApp (Green API)
 
@@ -136,6 +132,10 @@ Sections: timetable for any class, change log, teacher consultations, VTU Valmie
 **City buses.** An interactive map (Leaflet 1.9.4 from unpkg, Esri grey basemap) fed live from the Valmiera municipality ArcGIS services: route lines in the official colours read from the municipality's web map, stop markers, a searchable stop list, a route bar that highlights one route and filters its stops, and "nearest stop" via geolocation. Timetables are the official per-stop images attached there; no times are copied into this repo.
 
 **Intercity.** `transit.py` (workflow `transit.yml`, daily) builds a compact timetable and fare shards from the ATD (buses) and VIVI (trains) GTFS feeds and stores them in the `TRANSIT` KV namespace; the `edupage-proxy` Worker serves them at `/transit/*`, and `docs/v2/js/route.js` searches journeys in the browser. 1188.lv offers no API and disallows automated searches, so it is only linked.
+
+**Lunch menu.** Clicking a *Pusdienas* slot opens the day's menu from `docs/data/menu.json` (`items: [{date, image}]`). SIA Glazūra posts it only on Facebook, which serves no posts without a login, so it is updated by hand: add `{"date": "YYYY-MM-DD", "image": "..."}` with either an uploaded file under `docs/data/menu/` (path relative to `docs/data/`, e.g. `menu/2026-12-04.jpg`) or the image address copied from the Facebook post (those links expire after some days). A day without its own entry shows the newest one from the last 6 days with an "may be outdated" warning, otherwise "not available".
+
+**Changes in the timetable.** `docs/v2/js/substitutions.js` applies the day's EduPage substitutions to the lessons like v1: a changed lesson replaces the original in its slot (marked *mainīta*, the original in the tooltip), a cancelled one stays struck through (*atcelta*), an added one is placed by the bell table (*pievienota*). Tests: `node --test tests/*.test.js`.
 
 **PWA.** `docs/v2/manifest.webmanifest` + `docs/v2/sw.js`, scoped to `/v2/`. The service worker precaches the app shell, serves class and consultation data network-first with an offline fallback (the page then shows a "Bezsaistē" banner with the data's timestamp) and never caches ArcGIS. **When changing any file in `docs/v2/`, bump `VERSION` in `sw.js`**; open apps then show "Pieejama jauna versija · Atjaunot" instead of reloading on their own.
 

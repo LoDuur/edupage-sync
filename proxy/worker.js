@@ -92,7 +92,22 @@ async function handleAI(request, env, url) {
   return json(request, { error: "not found" }, 404);
 }
 
+const SYNC_DISPATCH_URL = "https://api.github.com/repos/LoDuur/edupage-sync/actions/workflows/sync.yml/dispatches";
+
+async function dispatchSync(env) {
+  const response = await fetch(SYNC_DISPATCH_URL, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GITHUB_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "edupage-proxy", "X-GitHub-Api-Version": "2022-11-28" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (!response.ok) throw new Error(`sync dispatch failed: ${response.status} ${await response.text()}`);
+}
+
 export default {
+  async scheduled(controller, env, ctx) {
+    if (!env.GITHUB_DISPATCH_TOKEN) return;
+    ctx.waitUntil(dispatchSync(env));
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/ai/")) return handleAI(request, env, url);
