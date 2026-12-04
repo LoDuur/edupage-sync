@@ -17,7 +17,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     env:
       HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
@@ -41,6 +41,16 @@ jobs:
           GREEN_API_ID_INSTANCE: ${{ secrets.GREEN_API_ID_INSTANCE }}
           GREEN_API_TOKEN: ${{ secrets.GREEN_API_TOKEN }}
           WHATSAPP_CHAT_ID: ${{ secrets.WHATSAPP_CHAT_ID }}
+      - name: Check lunch menu
+        id: menu
+        run: python menu.py --check >> "$GITHUB_OUTPUT"
+      - name: Fetch lunch menu
+        if: steps.menu.outputs.needed == 'true'
+        continue-on-error: true
+        run: |
+          pip install -q playwright==1.65.3
+          python -m playwright install --with-deps --only-shell chromium >/dev/null
+          python menu.py
       - name: Commit state
         id: commit
         run: |

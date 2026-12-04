@@ -58,10 +58,7 @@ export function createMenu({ sheet, title, body }) {
   }
 
   sheet.addEventListener("click", event => { if (event.target === sheet) sheet.close(); });
-  sheet.addEventListener("close", () => {
-    requestId++;
-    document.querySelector(`[data-menu="${openedFor}"]`)?.focus();
-  });
+  sheet.addEventListener("close", () => document.querySelector(`[data-menu="${openedFor}"]`)?.focus());
 
   return { open };
 }
