@@ -6666,12 +6666,5 @@
   "525",
   "526"
  ],
- "substitutions": {
-  "2026-12-03|8 - 9|(Svešval.(B1)- krievu val.) ➔ Programmas izstrādes process - Aizvietošana: (Sorochynska Olha) ➔ Uškāns Kaspars, Mainīt kabinetu: (310.) ➔ V115., Priekšmeta maiņa": {
-   "date": "2026-12-03",
-   "kind": "change",
-   "period": "8 - 9",
-   "text": "(Svešval.(B1)- krievu val.) ➔ Programmas izstrādes process - Aizvietošana: (Sorochynska Olha) ➔ Uškāns Kaspars, Mainīt kabinetu: (310.) ➔ V115., Priekšmeta maiņa"
-  }
- }
+ "substitutions": {}
 }
