@@ -5971,12 +5971,6 @@
   "526"
  ],
  "substitutions": {
-  "2026-12-09|5|(Datu bāzu tehnoloģijas) ➔ Dabaszinības - Aizvietošana: (Tomsons Kalvis) ➔ Ārne Dace, Mainīt kabinetu: (206.) ➔ 204., Priekšmeta maiņa": {
-   "date": "2026-12-09",
-   "kind": "change",
-   "period": "5",
-   "text": "(Datu bāzu tehnoloģijas) ➔ Dabaszinības - Aizvietošana: (Tomsons Kalvis) ➔ Ārne Dace, Mainīt kabinetu: (206.) ➔ 204., Priekšmeta maiņa"
-  },
   "2026-12-10|9|(Programmas izstrādes process) ➔ Matemātikas speciālās nodaļas - Aizvietošana: (Uškāns Kaspars) ➔ Misiņa Tija, Mainīt kabinetu: (V115.) ➔ 223., Priekšmeta maiņa": {
    "date": "2026-12-10",
    "kind": "change",
