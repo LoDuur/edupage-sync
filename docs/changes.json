@@ -1,5 +1,45 @@
 [
  {
+  "time": "2026-12-11T05:52:34+02:00",
+  "versions": [
+   "525",
+   "526",
+   "527"
+  ],
+  "added": [
+   "Pr 14.12 1.–2. Iniciatīva un uzņēmējdarb. (1.l.) (307.)",
+   "Pr 14.12 3.–4. Iniciatīva un uzņēmējdarb. (1.l.) (307.)",
+   "Pr 14.12 5. Pusdienas",
+   "Pr 14.12 6.–7. Matemātikas speciālās nodaļas (223.)",
+   "Pr 14.12 8.–9. Latviešu val. I (354.)",
+   "Pr 14.12 10. Grupas stunda (118.)",
+   "Ot 15.12 2.–3. Dabaszinības (212.)",
+   "Ot 15.12 4. Latviešu val. I (354.)",
+   "Ot 15.12 5. Pusdienas",
+   "Ot 15.12 6. Sociālās zin. un vēsture (355.)",
+   "Ot 15.12 7.–8. Programmas koda rakstīšana(Kodēšana) (202.)",
+   "Ot 15.12 9.–10. Sociālās zin. un vēsture (355.)",
+   "Tr 16.12 1. Dabaszinības (212.)",
+   "Tr 16.12 2. Matemātika I (356.)",
+   "Tr 16.12 3.–4. Svešval. I (B2) - angļu val. (213.)",
+   "Tr 16.12 5. Pusdienas",
+   "Tr 16.12 6.–7. Sociālās zin. un vēsture (355.)",
+   "Tr 16.12 8.–9. Matemātikas speciālās nodaļas (223.)",
+   "Ce 17.12 1.–2. Matemātikas speciālās nodaļas (223.)",
+   "Ce 17.12 3. Datu bāzu tehnoloģijas (206.)",
+   "Ce 17.12 4. Pusdienas",
+   "Ce 17.12 5. Programmas izstrādes process (V115.)",
+   "Ce 17.12 6. Dabaszinības (212.)",
+   "Pk 18.12 1.–2. Dabaszinības (221.)",
+   "Pk 18.12 3.–4. Sports (303.)",
+   "Pk 18.12 5. Pusdienas",
+   "Pk 18.12 6.–7. Sociālās zin. un vēsture (355.)",
+   "Pk 18.12 8.–9. Programmas koda rakstīšana(Kodēšana) (202.)"
+  ],
+  "changed": [],
+  "removed": []
+ },
+ {
   "time": "2026-12-03T22:01:52+02:00",
   "versions": [
    "524",
