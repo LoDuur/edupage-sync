@@ -1,134 +1,5 @@
 {
  "events": {
-  "2026-10-14|1|*135": {
-   "date": "2026-10-14",
-   "dayType": "midweek",
-   "description": "Skolotājs: S.Krastiņa\nStundas: 1.–2.\nStundu saraksts v515",
-   "end": "2026-10-14T09:50:00+03:00",
-   "gcal_id": "dojimmej05kjp1t8a3lb6624a0",
-   "groups": [],
-   "hash": "225e2787139945a8ed4bb16a68eacb886b6f2370",
-   "location": "213.",
-   "periods": "1.–2.",
-   "slots": [
-    [
-     490,
-     530
-    ],
-    [
-     550,
-     590
-    ]
-   ],
-   "start": "2026-10-14T08:10:00+03:00",
-   "summary": "Svešval. I (B2) - angļu val.",
-   "teachers": [
-    "S.Krastiņa"
-   ],
-   "version": "515"
-  },
-  "2026-10-14|3|*535": {
-   "date": "2026-10-14",
-   "dayType": "midweek",
-   "description": "Skolotājs: I.Kobiaka\nStundas: 3.–4.\nStundu saraksts v515",
-   "end": "2026-10-14T11:30:00+03:00",
-   "gcal_id": "082t6qbkoldt0t1rjjnoepk2gg",
-   "groups": [],
-   "hash": "6e64981a9cde205bbe97b323a0d833b15e09349a",
-   "location": "222.",
-   "periods": "3.–4.",
-   "slots": [
-    [
-     600,
-     640
-    ],
-    [
-     650,
-     690
-    ]
-   ],
-   "start": "2026-10-14T10:00:00+03:00",
-   "summary": "Iniciatīva un uzņēmējdarb. (1.l.)",
-   "teachers": [
-    "I.Kobiaka"
-   ],
-   "version": "515"
-  },
-  "2026-10-14|5|*13": {
-   "date": "2026-10-14",
-   "dayType": "midweek",
-   "description": "Stundas: 5.\nStundu saraksts v515",
-   "end": "2026-10-14T12:20:00+03:00",
-   "gcal_id": "enn4orbgnaj1v6ch4gg40np1as",
-   "groups": [],
-   "hash": "930d5ec79c5570af6d0c411b00d0a23773c7eeac",
-   "location": "",
-   "periods": "5.",
-   "slots": [
-    [
-     700,
-     740
-    ]
-   ],
-   "start": "2026-10-14T11:40:00+03:00",
-   "summary": "Pusdienas",
-   "teachers": [],
-   "version": "515"
-  },
-  "2026-10-14|6|*280": {
-   "date": "2026-10-14",
-   "dayType": "midweek",
-   "description": "Skolotājs: E.Millere\nStundas: 6.–7.\nStundu saraksts v515",
-   "end": "2026-10-14T14:00:00+03:00",
-   "gcal_id": "t935a3qld0n3vk3uihqro66cu8",
-   "groups": [],
-   "hash": "a4234e19a9b65cb340a97a2b6851f27c36db887b",
-   "location": "356.",
-   "periods": "6.–7.",
-   "slots": [
-    [
-     750,
-     790
-    ],
-    [
-     800,
-     840
-    ]
-   ],
-   "start": "2026-10-14T12:30:00+03:00",
-   "summary": "Matemātika I",
-   "teachers": [
-    "E.Millere"
-   ],
-   "version": "515"
-  },
-  "2026-10-14|8|*527": {
-   "date": "2026-10-14",
-   "dayType": "midweek",
-   "description": "Skolotājs: O.Sorochynska\nStundas: 8.–9.\nStundu saraksts v515",
-   "end": "2026-10-14T15:40:00+03:00",
-   "gcal_id": "m71nd3ph3ucna3ppcit1v7o6rc",
-   "groups": [],
-   "hash": "fa2c07a1e0632ade9c3d0c0c8818896d88b3bcec",
-   "location": "310.",
-   "periods": "8.–9.",
-   "slots": [
-    [
-     850,
-     890
-    ],
-    [
-     900,
-     940
-    ]
-   ],
-   "start": "2026-10-14T14:10:00+03:00",
-   "summary": "Svešval.(B1)- krievu val.",
-   "teachers": [
-    "O.Sorochynska"
-   ],
-   "version": "515"
-  },
   "2026-10-15|2|*937": {
    "date": "2026-10-15",
    "dayType": "midweek",
@@ -6411,5 +6282,30 @@
   "526",
   "527"
  ],
- "substitutions": {}
+ "substitutions": {
+  "2026-12-14|1|Iniciatīva un uzņēmējdarb. (1.l.) - (Kobiaka Ilze), (307.), stunda nenotiek": {
+   "date": "2026-12-14",
+   "kind": "change",
+   "period": "1",
+   "text": "Iniciatīva un uzņēmējdarb. (1.l.) - (Kobiaka Ilze), (307.), stunda nenotiek"
+  },
+  "2026-12-14|2|(Iniciatīva un uzņēmējdarb. (1.l.)) ➔ Sociālās zinības un vēsture - Aizvietošana: (Kobiaka Ilze) ➔ Šamšele Agita, Mainīt kabinetu: (307.) ➔ 355., Priekšmeta maiņa": {
+   "date": "2026-12-14",
+   "kind": "change",
+   "period": "2",
+   "text": "(Iniciatīva un uzņēmējdarb. (1.l.)) ➔ Sociālās zinības un vēsture - Aizvietošana: (Kobiaka Ilze) ➔ Šamšele Agita, Mainīt kabinetu: (307.) ➔ 355., Priekšmeta maiņa"
+  },
+  "2026-12-14|3|(Iniciatīva un uzņēmējdarb. (1.l.)) ➔ Grupas stunda - Aizvietošana: (Kobiaka Ilze) ➔ Bērziņa Inga, Priekšmeta maiņa": {
+   "date": "2026-12-14",
+   "kind": "change",
+   "period": "3",
+   "text": "(Iniciatīva un uzņēmējdarb. (1.l.)) ➔ Grupas stunda - Aizvietošana: (Kobiaka Ilze) ➔ Bērziņa Inga, Priekšmeta maiņa"
+  },
+  "2026-12-14|4|Iniciatīva un uzņēmējdarb. (1.l.) - Aizvietošana: (Kobiaka Ilze) ➔ Upeniece Anita, aizvieto pedagogs A.Upeniece": {
+   "date": "2026-12-14",
+   "kind": "change",
+   "period": "4",
+   "text": "Iniciatīva un uzņēmējdarb. (1.l.) - Aizvietošana: (Kobiaka Ilze) ➔ Upeniece Anita, aizvieto pedagogs A.Upeniece"
+  }
+ }
 }
