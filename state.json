@@ -6032,30 +6032,5 @@
   "526",
   "527"
  ],
- "substitutions": {
-  "2026-12-17|2|(Matemātikas speciālās nodaļas) ➔ Fizika I - Aizvietošana: (Misiņa Tija) ➔ Datorium, Mainīt kabinetu: (223.) ➔ 353., Priekšmeta maiņa": {
-   "date": "2026-12-17",
-   "kind": "change",
-   "period": "2",
-   "text": "(Matemātikas speciālās nodaļas) ➔ Fizika I - Aizvietošana: (Misiņa Tija) ➔ Datorium, Mainīt kabinetu: (223.) ➔ 353., Priekšmeta maiņa"
-  },
-  "2026-12-17|3|(Datu bāzu tehnoloģijas) ➔ Fizika I - Aizvietošana: (Tomsons Kalvis) ➔ Datorium, Mainīt kabinetu: (206.) ➔ 353., Priekšmeta maiņa": {
-   "date": "2026-12-17",
-   "kind": "change",
-   "period": "3",
-   "text": "(Datu bāzu tehnoloģijas) ➔ Fizika I - Aizvietošana: (Tomsons Kalvis) ➔ Datorium, Mainīt kabinetu: (206.) ➔ 353., Priekšmeta maiņa"
-  },
-  "2026-12-17|4|(Pusdienas) ➔ Dabaszinības - +Ārne Dace, +212., Priekšmeta maiņa": {
-   "date": "2026-12-17",
-   "kind": "change",
-   "period": "4",
-   "text": "(Pusdienas) ➔ Dabaszinības - +Ārne Dace, +212., Priekšmeta maiņa"
-  },
-  "2026-12-17|6|Dabaszinības - (Ārne Dace), (212.), stunda nenotiek": {
-   "date": "2026-12-17",
-   "kind": "change",
-   "period": "6",
-   "text": "Dabaszinības - (Ārne Dace), (212.), stunda nenotiek"
-  }
- }
+ "substitutions": {}
 }
