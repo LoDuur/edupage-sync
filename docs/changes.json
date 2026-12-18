@@ -1,5 +1,45 @@
 [
  {
+  "time": "2026-12-18T16:43:06+02:00",
+  "versions": [
+   "526",
+   "527",
+   "528"
+  ],
+  "added": [
+   "Pr 04.01 1.–2. Programmas izstrādes process (V115.)",
+   "Pr 04.01 3.–4. Svešval. I (B2) - angļu val. (213.)",
+   "Pr 04.01 5. Pusdienas",
+   "Pr 04.01 6.–7. Matemātikas speciālās nodaļas (223.)",
+   "Pr 04.01 8.–9. Programmas koda rakstīšana(Kodēšana) (202.)",
+   "Ot 05.01 2.–3. Programmas koda rakstīšana(Kodēšana) (202.)",
+   "Ot 05.01 4.–5. Iniciatīva un uzņēmējdarb. (1.l.) (307.)",
+   "Ot 05.01 6. Pusdienas",
+   "Ot 05.01 7.–8. Programmas koda rakstīšana(Kodēšana) (202.)",
+   "Ot 05.01 9.–10. Dabaszinības (212.)",
+   "Tr 06.01 1.–2. Iniciatīva un uzņēmējdarb. (1.l.) (307.)",
+   "Tr 06.01 3.–4. Matemātikas speciālās nodaļas (223.)",
+   "Tr 06.01 5. Latviešu val. I (354.)",
+   "Tr 06.01 6. Pusdienas",
+   "Tr 06.01 7. Sociālās zin. un vēsture (355.)",
+   "Tr 06.01 8.–9. Matemātika I (356.)",
+   "Ce 07.01 1. Grupas stunda (352.)",
+   "Ce 07.01 2.–3. Fizika I (355.)",
+   "Ce 07.01 4. Pusdienas",
+   "Ce 07.01 5. Literatūra I (354.)",
+   "Ce 07.01 6.–7. Svešval. I (B2) - angļu val. (213.)",
+   "Ce 07.01 8.–9. Programmas izstrādes process (V115.)",
+   "Pk 08.01 1.–2. Dabaszinības (221.)",
+   "Pk 08.01 3.–4. Programmas izstrādes process (V115.)",
+   "Pk 08.01 5. Svešval. I (B2) - angļu val. (213.)",
+   "Pk 08.01 6. Pusdienas",
+   "Pk 08.01 7.–8. Programmas koda rakstīšana(Kodēšana) (202.)",
+   "Pk 08.01 9. Programmas koda rakstīšana(Kodēšana) (202.)"
+  ],
+  "changed": [],
+  "removed": []
+ },
+ {
   "time": "2026-12-11T05:52:34+02:00",
   "versions": [
    "525",
