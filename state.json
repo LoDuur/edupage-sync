@@ -1,130 +1,5 @@
 {
  "events": {
-  "2026-10-29|2|*821": {
-   "date": "2026-10-29",
-   "dayType": "midweek",
-   "description": "Skolotājs: Datorium\nStundas: 2.–3.\nStundu saraksts v519",
-   "end": "2026-10-29T10:30:00+02:00",
-   "gcal_id": "0cg3faimtluf71anbhlpjtr67c",
-   "groups": [],
-   "hash": "a54e65ca79951bcab74cf829eb995e07374cf311",
-   "location": "355.",
-   "periods": "2.–3.",
-   "slots": [
-    [
-     540,
-     580
-    ],
-    [
-     590,
-     630
-    ]
-   ],
-   "start": "2026-10-29T09:00:00+02:00",
-   "summary": "Fizika I",
-   "teachers": [
-    "Datorium"
-   ],
-   "version": "519"
-  },
-  "2026-10-29|4|*710": {
-   "date": "2026-10-29",
-   "dayType": "midweek",
-   "description": "Skolotājs: I.Bērziņa\nStundas: 4.\nStundu saraksts v519",
-   "end": "2026-10-29T11:30:00+02:00",
-   "gcal_id": "o6gs2e425fos1f7s5po42btg8k",
-   "groups": [],
-   "hash": "df44402c99911239dfff48d735fd77eff4edffb2",
-   "location": "118.",
-   "periods": "4.",
-   "slots": [
-    [
-     650,
-     690
-    ]
-   ],
-   "start": "2026-10-29T10:50:00+02:00",
-   "summary": "Grupas stunda",
-   "teachers": [
-    "I.Bērziņa"
-   ],
-   "version": "519"
-  },
-  "2026-10-29|5|*13": {
-   "date": "2026-10-29",
-   "dayType": "midweek",
-   "description": "Stundas: 5.\nStundu saraksts v519",
-   "end": "2026-10-29T12:20:00+02:00",
-   "gcal_id": "760t0aed0db74a9l1d12ce2t4o",
-   "groups": [],
-   "hash": "05461e8f4e4459a0f624d1d1bb96e14f4754d937",
-   "location": "",
-   "periods": "5.",
-   "slots": [
-    [
-     700,
-     740
-    ]
-   ],
-   "start": "2026-10-29T11:40:00+02:00",
-   "summary": "Pusdienas",
-   "teachers": [],
-   "version": "519"
-  },
-  "2026-10-29|6|*453": {
-   "date": "2026-10-29",
-   "dayType": "midweek",
-   "description": "Skolotājs: T.Misiņa\nStundas: 6.–7.\nStundu saraksts v519",
-   "end": "2026-10-29T14:00:00+02:00",
-   "gcal_id": "0ksmnhj8kv931i7upnietsg3ug",
-   "groups": [],
-   "hash": "d04613cb4645a88a9aa6efe7bad69f0d850b52cd",
-   "location": "223.",
-   "periods": "6.–7.",
-   "slots": [
-    [
-     750,
-     790
-    ],
-    [
-     800,
-     840
-    ]
-   ],
-   "start": "2026-10-29T12:30:00+02:00",
-   "summary": "Matemātikas speciālās nodaļas",
-   "teachers": [
-    "T.Misiņa"
-   ],
-   "version": "519"
-  },
-  "2026-10-29|8|*457": {
-   "date": "2026-10-29",
-   "dayType": "midweek",
-   "description": "Skolotājs: K.Tomsons\nStundas: 8.–9.\nStundu saraksts v519",
-   "end": "2026-10-29T15:40:00+02:00",
-   "gcal_id": "55jk84m6t2esfc5ulmt8sf8bkg",
-   "groups": [],
-   "hash": "d94b7af946c6a7dc06bd7216b6645906581ad887",
-   "location": "206.",
-   "periods": "8.–9.",
-   "slots": [
-    [
-     850,
-     890
-    ],
-    [
-     900,
-     940
-    ]
-   ],
-   "start": "2026-10-29T14:10:00+02:00",
-   "summary": "Datu bāzu tehnoloģijas",
-   "teachers": [
-    "K.Tomsons"
-   ],
-   "version": "519"
-  },
   "2026-10-30|1|*456": {
    "date": "2026-10-30",
    "dayType": "friday",
@@ -5658,6 +5533,727 @@
     "S.Upīte"
    ],
    "version": "528"
+  },
+  "2027-01-11|1|*382": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: I.Bērziņa\nStundas: 1.\nStundu saraksts v529",
+   "end": "2027-01-11T08:50:00+02:00",
+   "gcal_id": "edm7to8kvndqdmj8desin0qdqk",
+   "groups": [],
+   "hash": "afd9058f5764400777519592a9cf56aec7b84141",
+   "location": "354.",
+   "periods": "1.",
+   "slots": [
+    [
+     490,
+     530
+    ]
+   ],
+   "start": "2027-01-11T08:10:00+02:00",
+   "summary": "Grupas stunda",
+   "teachers": [
+    "I.Bērziņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-11|2|*491": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: E.Millere\nStundas: 2.\nStundu saraksts v529",
+   "end": "2027-01-11T10:00:00+02:00",
+   "gcal_id": "p36vopa8ngveta93i6r3sldg6g",
+   "groups": [],
+   "hash": "f56282bdea20d224a08715cfd4b1bca747db4fd1",
+   "location": "356.",
+   "periods": "2.",
+   "slots": [
+    [
+     560,
+     600
+    ]
+   ],
+   "start": "2027-01-11T09:20:00+02:00",
+   "summary": "Matemātika I",
+   "teachers": [
+    "E.Millere"
+   ],
+   "version": "529"
+  },
+  "2027-01-11|3|*581": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: K.Uškāns\nStundas: 3.\nStundu saraksts v529",
+   "end": "2027-01-11T10:50:00+02:00",
+   "gcal_id": "4flt3vgirk1vmah8ckisu1s520",
+   "groups": [],
+   "hash": "a6325ac93ed9e842a195a095f293ee81eea39a37",
+   "location": "V115.",
+   "periods": "3.",
+   "slots": [
+    [
+     610,
+     650
+    ]
+   ],
+   "start": "2027-01-11T10:10:00+02:00",
+   "summary": "Programmas izstrādes process",
+   "teachers": [
+    "K.Uškāns"
+   ],
+   "version": "529"
+  },
+  "2027-01-11|4|*83": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: S.Krastiņa\nStundas: 4.\nStundu saraksts v529",
+   "end": "2027-01-11T11:40:00+02:00",
+   "gcal_id": "g4kche8rgb4tr61me262kfoeus",
+   "groups": [],
+   "hash": "66ea97e5384beea8e0d1c5159e8f9ba2e5f94461",
+   "location": "213.",
+   "periods": "4.",
+   "slots": [
+    [
+     660,
+     700
+    ]
+   ],
+   "start": "2027-01-11T11:00:00+02:00",
+   "summary": "Svešval. I (B2) - angļu val.",
+   "teachers": [
+    "S.Krastiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-11|5|*9": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Stundas: 5.\nStundu saraksts v529",
+   "end": "2027-01-11T12:30:00+02:00",
+   "gcal_id": "929f2dpb9cjq16pm855en04bs4",
+   "groups": [],
+   "hash": "7e927a79a13df878c56a3ace0c68438858ab7e0c",
+   "location": "",
+   "periods": "5.",
+   "slots": [
+    [
+     710,
+     750
+    ]
+   ],
+   "start": "2027-01-11T11:50:00+02:00",
+   "summary": "Pusdienas",
+   "teachers": [],
+   "version": "529"
+  },
+  "2027-01-11|6|*179": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: A.Šamšele\nStundas: 6.–7.\nStundu saraksts v529",
+   "end": "2027-01-11T14:10:00+02:00",
+   "gcal_id": "9l81oq5ohjmp5m6nu1sefufhus",
+   "groups": [],
+   "hash": "f564bbda16d8912b0f34e2cd783d22274c69e0a3",
+   "location": "355.",
+   "periods": "6.–7.",
+   "slots": [
+    [
+     760,
+     800
+    ],
+    [
+     810,
+     850
+    ]
+   ],
+   "start": "2027-01-11T12:40:00+02:00",
+   "summary": "Sociālās zin. un vēsture",
+   "teachers": [
+    "A.Šamšele"
+   ],
+   "version": "529"
+  },
+  "2027-01-11|8|*189": {
+   "date": "2027-01-11",
+   "dayType": "monday",
+   "description": "Skolotājs: S.Upīte\nStundas: 8.–9.\nStundu saraksts v529",
+   "end": "2027-01-11T15:50:00+02:00",
+   "gcal_id": "u1atndfrt9t2cj8thkf8u6gtfs",
+   "groups": [],
+   "hash": "b2a976e62fef76fae2ae18cf440cb419d567eb8d",
+   "location": "202.",
+   "periods": "8.–9.",
+   "slots": [
+    [
+     860,
+     900
+    ],
+    [
+     910,
+     950
+    ]
+   ],
+   "start": "2027-01-11T14:20:00+02:00",
+   "summary": "Programmas koda rakstīšana(Kodēšana)",
+   "teachers": [
+    "S.Upīte"
+   ],
+   "version": "529"
+  },
+  "2027-01-12|2|*193": {
+   "date": "2027-01-12",
+   "dayType": "midweek",
+   "description": "Skolotājs: K.Uškāns\nStundas: 2.–3.\nStundu saraksts v529",
+   "end": "2027-01-12T10:40:00+02:00",
+   "gcal_id": "3gaddlj6ed7la395v2n1vaokb4",
+   "groups": [],
+   "hash": "50460685bd1b9e448c36328f56e28d6895fcfae3",
+   "location": "V115.",
+   "periods": "2.–3.",
+   "slots": [
+    [
+     550,
+     590
+    ],
+    [
+     600,
+     640
+    ]
+   ],
+   "start": "2027-01-12T09:10:00+02:00",
+   "summary": "Programmas izstrādes process",
+   "teachers": [
+    "K.Uškāns"
+   ],
+   "version": "529"
+  },
+  "2027-01-12|4|*175": {
+   "date": "2027-01-12",
+   "dayType": "midweek",
+   "description": "Skolotājs: A.Eiklone\nStundas: 4.–5.\nStundu saraksts v529",
+   "end": "2027-01-12T12:20:00+02:00",
+   "gcal_id": "n0cqd1868f08u83qpf82roe6a8",
+   "groups": [],
+   "hash": "b71a7e6c601d038e57c6902887824f6f70e99487",
+   "location": "354.",
+   "periods": "4.–5.",
+   "slots": [
+    [
+     650,
+     690
+    ],
+    [
+     700,
+     740
+    ]
+   ],
+   "start": "2027-01-12T10:50:00+02:00",
+   "summary": "Literatūra I",
+   "teachers": [
+    "A.Eiklone"
+   ],
+   "version": "529"
+  },
+  "2027-01-12|6|*9": {
+   "date": "2027-01-12",
+   "dayType": "midweek",
+   "description": "Stundas: 6.\nStundu saraksts v529",
+   "end": "2027-01-12T13:10:00+02:00",
+   "gcal_id": "1589gbktm6knaqrps6g2s8spks",
+   "groups": [],
+   "hash": "31f1b895aee0ed47cac3e4060f521b96b834eb9a",
+   "location": "",
+   "periods": "6.",
+   "slots": [
+    [
+     750,
+     790
+    ]
+   ],
+   "start": "2027-01-12T12:30:00+02:00",
+   "summary": "Pusdienas",
+   "teachers": [],
+   "version": "529"
+  },
+  "2027-01-12|7|*105": {
+   "date": "2027-01-12",
+   "dayType": "midweek",
+   "description": "Skolotājs: E.Millere\nStundas: 7.–8.\nStundu saraksts v529",
+   "end": "2027-01-12T14:50:00+02:00",
+   "gcal_id": "s8ch1068o05tvuda3dq5huao6g",
+   "groups": [],
+   "hash": "cefaa3423abecc286bb202870004475c4eafc255",
+   "location": "356.",
+   "periods": "7.–8.",
+   "slots": [
+    [
+     800,
+     840
+    ],
+    [
+     850,
+     890
+    ]
+   ],
+   "start": "2027-01-12T13:20:00+02:00",
+   "summary": "Matemātika I",
+   "teachers": [
+    "E.Millere"
+   ],
+   "version": "529"
+  },
+  "2027-01-12|9|*189": {
+   "date": "2027-01-12",
+   "dayType": "midweek",
+   "description": "Skolotājs: S.Upīte\nStundas: 9.–10.\nStundu saraksts v529",
+   "end": "2027-01-12T16:30:00+02:00",
+   "gcal_id": "7pab3upg1onsftmjj4pdkmhog0",
+   "groups": [],
+   "hash": "a317825c876282f293fd7548f508fe40292fe734",
+   "location": "202.",
+   "periods": "9.–10.",
+   "slots": [
+    [
+     900,
+     940
+    ],
+    [
+     950,
+     990
+    ]
+   ],
+   "start": "2027-01-12T15:00:00+02:00",
+   "summary": "Programmas koda rakstīšana(Kodēšana)",
+   "teachers": [
+    "S.Upīte"
+   ],
+   "version": "529"
+  },
+  "2027-01-13|1|*84": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Skolotājs: S.Krastiņa\nStundas: 1.–2.\nStundu saraksts v529",
+   "end": "2027-01-13T09:50:00+02:00",
+   "gcal_id": "qjn2vjke5lb6408fh2u2vdpa4s",
+   "groups": [],
+   "hash": "6d3424b6adf9db0138b1d374d18ea4e4de42ce76",
+   "location": "213.",
+   "periods": "1.–2.",
+   "slots": [
+    [
+     490,
+     530
+    ],
+    [
+     550,
+     590
+    ]
+   ],
+   "start": "2027-01-13T08:10:00+02:00",
+   "summary": "Svešval. I (B2) - angļu val.",
+   "teachers": [
+    "S.Krastiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-13|3|*188": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Skolotājs: T.Misiņa\nStundas: 3.\nStundu saraksts v529",
+   "end": "2027-01-13T10:40:00+02:00",
+   "gcal_id": "es5k7bvg659ua87srrlin3dvds",
+   "groups": [],
+   "hash": "aa0bb48d04b2ff58e094f71a334412eae5172357",
+   "location": "223.",
+   "periods": "3.",
+   "slots": [
+    [
+     600,
+     640
+    ]
+   ],
+   "start": "2027-01-13T10:00:00+02:00",
+   "summary": "Matemātikas speciālās nodaļas",
+   "teachers": [
+    "T.Misiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-13|4|*9": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Stundas: 4.\nStundu saraksts v529",
+   "end": "2027-01-13T11:30:00+02:00",
+   "gcal_id": "pgmef6af1fqnadkdbp4ba5uefk",
+   "groups": [],
+   "hash": "9a10d682093e0702d96fc4f7688d25651b8d5704",
+   "location": "",
+   "periods": "4.",
+   "slots": [
+    [
+     650,
+     690
+    ]
+   ],
+   "start": "2027-01-13T10:50:00+02:00",
+   "summary": "Pusdienas",
+   "teachers": [],
+   "version": "529"
+  },
+  "2027-01-13|5|*83": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Skolotājs: S.Krastiņa\nStundas: 5.\nStundu saraksts v529",
+   "end": "2027-01-13T12:20:00+02:00",
+   "gcal_id": "b406ebg1aot9ipsjpao2p12q50",
+   "groups": [],
+   "hash": "285e47470af05488dd789c68337d41d91210c813",
+   "location": "213.",
+   "periods": "5.",
+   "slots": [
+    [
+     700,
+     740
+    ]
+   ],
+   "start": "2027-01-13T11:40:00+02:00",
+   "summary": "Svešval. I (B2) - angļu val.",
+   "teachers": [
+    "S.Krastiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-13|6|*185": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Skolotājs: I.Kobiaka\nStundas: 6.–7.\nStundu saraksts v529",
+   "end": "2027-01-13T14:00:00+02:00",
+   "gcal_id": "76a7med1lo1q5uapr792rgs6so",
+   "groups": [],
+   "hash": "fe966d84e352101953ccaaa26027b836723134c4",
+   "location": "355.",
+   "periods": "6.–7.",
+   "slots": [
+    [
+     750,
+     790
+    ],
+    [
+     800,
+     840
+    ]
+   ],
+   "start": "2027-01-13T12:30:00+02:00",
+   "summary": "Iniciatīva un uzņēmējdarb. (1.l.)",
+   "teachers": [
+    "I.Kobiaka"
+   ],
+   "version": "529"
+  },
+  "2027-01-13|8|*185": {
+   "date": "2027-01-13",
+   "dayType": "midweek",
+   "description": "Skolotājs: I.Kobiaka\nStundas: 8.–9.\nStundu saraksts v529",
+   "end": "2027-01-13T15:40:00+02:00",
+   "gcal_id": "fess2dcn606on72scv1bmigb5o",
+   "groups": [],
+   "hash": "b6341e48fc2a5b79fd7e262383451e76ed5c01e1",
+   "location": "221.",
+   "periods": "8.–9.",
+   "slots": [
+    [
+     850,
+     890
+    ],
+    [
+     900,
+     940
+    ]
+   ],
+   "start": "2027-01-13T14:10:00+02:00",
+   "summary": "Iniciatīva un uzņēmējdarb. (1.l.)",
+   "teachers": [
+    "I.Kobiaka"
+   ],
+   "version": "529"
+  },
+  "2027-01-14|1|*83": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Skolotājs: S.Krastiņa\nStundas: 1.\nStundu saraksts v529",
+   "end": "2027-01-14T08:50:00+02:00",
+   "gcal_id": "51na8fsa8q0aaqj0o8lhj17c64",
+   "groups": [],
+   "hash": "f2ff0ac04a39cf806b98fe54c2f5aa171d43a5bf",
+   "location": "213.",
+   "periods": "1.",
+   "slots": [
+    [
+     490,
+     530
+    ]
+   ],
+   "start": "2027-01-14T08:10:00+02:00",
+   "summary": "Svešval. I (B2) - angļu val.",
+   "teachers": [
+    "S.Krastiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-14|2|*436": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Skolotājs: Datorium\nStundas: 2.–3.\nStundu saraksts v529",
+   "end": "2027-01-14T10:30:00+02:00",
+   "gcal_id": "r5u47s93q387um7p5f2kne2ccs",
+   "groups": [],
+   "hash": "223d98db211dc832c0a1aa25efb4a87c851b68af",
+   "location": "355.",
+   "periods": "2.–3.",
+   "slots": [
+    [
+     540,
+     580
+    ],
+    [
+     590,
+     630
+    ]
+   ],
+   "start": "2027-01-14T09:00:00+02:00",
+   "summary": "Fizika I",
+   "teachers": [
+    "Datorium"
+   ],
+   "version": "529"
+  },
+  "2027-01-14|4|*182": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Skolotājs: L.Miķīte\nStundas: 4.\nStundu saraksts v529",
+   "end": "2027-01-14T11:30:00+02:00",
+   "gcal_id": "hdeouevr96fuq1kq0fqlk47cgg",
+   "groups": [],
+   "hash": "090a22854c79465a561b24eb987ccb7150953c50",
+   "location": "410.",
+   "periods": "4.",
+   "slots": [
+    [
+     650,
+     690
+    ]
+   ],
+   "start": "2027-01-14T10:50:00+02:00",
+   "summary": "Valoda, kult.izpratne un izpausmes (1.l.)",
+   "teachers": [
+    "L.Miķīte"
+   ],
+   "version": "529"
+  },
+  "2027-01-14|5|*9": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Stundas: 5.\nStundu saraksts v529",
+   "end": "2027-01-14T12:20:00+02:00",
+   "gcal_id": "bhn9kjrmg7u92mn9ut3p988c08",
+   "groups": [],
+   "hash": "071c423575ba12049747054d2d5e62e6f97cb98d",
+   "location": "",
+   "periods": "5.",
+   "slots": [
+    [
+     700,
+     740
+    ]
+   ],
+   "start": "2027-01-14T11:40:00+02:00",
+   "summary": "Pusdienas",
+   "teachers": [],
+   "version": "529"
+  },
+  "2027-01-14|6|*84": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Skolotājs: S.Krastiņa\nStundas: 6.–7.\nStundu saraksts v529",
+   "end": "2027-01-14T14:00:00+02:00",
+   "gcal_id": "pc5oo9uofs3fcr72c5hsdc691o",
+   "groups": [],
+   "hash": "c5c668e5028a40635bb2ede5b64e456611955a63",
+   "location": "213.",
+   "periods": "6.–7.",
+   "slots": [
+    [
+     750,
+     790
+    ],
+    [
+     800,
+     840
+    ]
+   ],
+   "start": "2027-01-14T12:30:00+02:00",
+   "summary": "Svešval. I (B2) - angļu val.",
+   "teachers": [
+    "S.Krastiņa"
+   ],
+   "version": "529"
+  },
+  "2027-01-14|8|*105": {
+   "date": "2027-01-14",
+   "dayType": "midweek",
+   "description": "Skolotājs: E.Millere\nStundas: 8.–9.\nStundu saraksts v529",
+   "end": "2027-01-14T15:40:00+02:00",
+   "gcal_id": "vd62l5k5jn0ve2t3ndlvk3poqs",
+   "groups": [],
+   "hash": "19521046217858dbbed63a904b89375d69f1939b",
+   "location": "356.",
+   "periods": "8.–9.",
+   "slots": [
+    [
+     850,
+     890
+    ],
+    [
+     900,
+     940
+    ]
+   ],
+   "start": "2027-01-14T14:10:00+02:00",
+   "summary": "Matemātika I",
+   "teachers": [
+    "E.Millere"
+   ],
+   "version": "529"
+  },
+  "2027-01-15|1|*484": {
+   "date": "2027-01-15",
+   "dayType": "friday",
+   "description": "Skolotājs: A.Šamšele\nStundas: 1.–2.\nStundu saraksts v529",
+   "end": "2027-01-15T09:40:00+02:00",
+   "gcal_id": "buv4qtc2r0tdr1ub6446m0p660",
+   "groups": [],
+   "hash": "c35a038659953b6a0c694ab606a55086fa9a257d",
+   "location": "355.",
+   "periods": "1.–2.",
+   "slots": [
+    [
+     490,
+     530
+    ],
+    [
+     540,
+     580
+    ]
+   ],
+   "start": "2027-01-15T08:10:00+02:00",
+   "summary": "Sociālās zin. un vēsture",
+   "teachers": [
+    "A.Šamšele"
+   ],
+   "version": "529"
+  },
+  "2027-01-15|3|*193": {
+   "date": "2027-01-15",
+   "dayType": "friday",
+   "description": "Skolotājs: K.Uškāns\nStundas: 3.–4.\nStundu saraksts v529",
+   "end": "2027-01-15T11:10:00+02:00",
+   "gcal_id": "t51hc5ihdttaqr9uo5d2qta9ag",
+   "groups": [],
+   "hash": "66d428232104338dc308dc140c5101178a26d18c",
+   "location": "V115.",
+   "periods": "3.–4.",
+   "slots": [
+    [
+     585,
+     625
+    ],
+    [
+     630,
+     670
+    ]
+   ],
+   "start": "2027-01-15T09:45:00+02:00",
+   "summary": "Programmas izstrādes process",
+   "teachers": [
+    "K.Uškāns"
+   ],
+   "version": "529"
+  },
+  "2027-01-15|5|*531": {
+   "date": "2027-01-15",
+   "dayType": "friday",
+   "description": "Skolotājs: I.Posse\nStundas: 5.\nStundu saraksts v529",
+   "end": "2027-01-15T11:55:00+02:00",
+   "gcal_id": "eeqvi0g0on7f7gbablld9n8of4",
+   "groups": [],
+   "hash": "4f0c840a5463b6ccab32feca0ed9907f7e4d77f2",
+   "location": "221.",
+   "periods": "5.",
+   "slots": [
+    [
+     675,
+     715
+    ]
+   ],
+   "start": "2027-01-15T11:15:00+02:00",
+   "summary": "Dabaszinības",
+   "teachers": [
+    "I.Posse"
+   ],
+   "version": "529"
+  },
+  "2027-01-15|6|*9": {
+   "date": "2027-01-15",
+   "dayType": "friday",
+   "description": "Stundas: 6.\nStundu saraksts v529",
+   "end": "2027-01-15T12:40:00+02:00",
+   "gcal_id": "ejo02ovp1q3ctigtcd5p5m4r3k",
+   "groups": [],
+   "hash": "4bf5c6edd507688046221ec229342d91bcc94234",
+   "location": "",
+   "periods": "6.",
+   "slots": [
+    [
+     720,
+     760
+    ]
+   ],
+   "start": "2027-01-15T12:00:00+02:00",
+   "summary": "Pusdienas",
+   "teachers": [],
+   "version": "529"
+  },
+  "2027-01-15|7|*814": {
+   "date": "2027-01-15",
+   "dayType": "friday",
+   "description": "Skolotājs: A.Eiklone\nStundas: 7.–9.\nStundu saraksts v529",
+   "end": "2027-01-15T14:55:00+02:00",
+   "gcal_id": "lu6u3vilnok2b3s5uai9mv32no",
+   "groups": [],
+   "hash": "538c5f3d237c631c5d7a3638444c3553249e4d75",
+   "location": "354.",
+   "periods": "7.–9.",
+   "slots": [
+    [
+     765,
+     805
+    ],
+    [
+     810,
+     850
+    ],
+    [
+     855,
+     895
+    ]
+   ],
+   "start": "2027-01-15T12:45:00+02:00",
+   "summary": "Latviešu val. I",
+   "teachers": [
+    "A.Eiklone"
+   ],
+   "version": "529"
   }
  },
  "last_daily": "2026-12-27",
@@ -5679,7 +6275,8 @@
   "525",
   "526",
   "527",
-  "528"
+  "528",
+  "529"
  ],
  "substitutions": {}
 }
