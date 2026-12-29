@@ -6278,5 +6278,18 @@
   "528",
   "529"
  ],
- "substitutions": {}
+ "substitutions": {
+  "2027-01-04|1 - 2|(Programmas izstrādes process) ➔ Sports - Aizvietošana: (Uškāns Kaspars) ➔ Māziņa Linda, Mainīt kabinetu: (V115.) ➔ 303.": {
+   "date": "2027-01-04",
+   "kind": "change",
+   "period": "1 - 2",
+   "text": "(Programmas izstrādes process) ➔ Sports - Aizvietošana: (Uškāns Kaspars) ➔ Māziņa Linda, Mainīt kabinetu: (V115.) ➔ 303."
+  },
+  "2027-01-05|10|Dabaszinības - (Ārne Dace), (212.), stunda nenotiek": {
+   "date": "2027-01-05",
+   "kind": "change",
+   "period": "10",
+   "text": "Dabaszinības - (Ārne Dace), (212.), stunda nenotiek"
+  }
+ }
 }
